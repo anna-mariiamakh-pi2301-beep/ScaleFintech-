@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img">
+<defs>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9d5cff" stop-opacity=".55"/><stop offset="1" stop-color="#9d5cff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="240" cy="170" rx="230" ry="160" fill="url(#glow)"/>
+<rect x="30" y="20" width="420" height="262" rx="16" fill="#0d0d1a" stroke="#6d4bd8" stroke-width="2"/>
+<path d="M30 36a16 16 0 0 1 16-16h388a16 16 0 0 1 16 16v18H30z" fill="#1a1a35"/>
+<circle cx="54" cy="38" r="5" fill="#ef4444"/><circle cx="72" cy="38" r="5" fill="#f59e0b"/><circle cx="90" cy="38" r="5" fill="#22c55e"/>
+<rect x="140" y="29" width="200" height="18" rx="9" fill="#12122a"/><text x="240" y="42" font-family="Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">app.scalefintech.com</text>
+<rect x="30" y="54" width="48" height="228" fill="#0a0a18"/>
+<g fill="#94a3b8"><rect x="42" y="72" width="24" height="24" rx="7" fill="#7c3aed"/><rect x="42" y="108" width="24" height="24" rx="7" fill="#1f1f3d"/><rect x="42" y="144" width="24" height="24" rx="7" fill="#1f1f3d"/><rect x="42" y="180" width="24" height="24" rx="7" fill="#1f1f3d"/></g>
+<g font-family="Inter, Arial, Helvetica, sans-serif">
+<rect x="96" y="70" width="104" height="58" rx="10" fill="#12122a"/><text x="108" y="96" font-size="18" font-weight="800" fill="#fff">$48.2K</text><text x="108" y="115" font-size="10" fill="#94a3b8">Revenue</text>
+<rect x="212" y="70" width="104" height="58" rx="10" fill="#12122a"/><text x="224" y="96" font-size="18" font-weight="800" fill="#22c55e">+12%</text><text x="224" y="115" font-size="10" fill="#94a3b8">Growth</text>
+<rect x="328" y="70" width="104" height="58" rx="10" fill="#12122a"/><text x="340" y="96" font-size="18" font-weight="800" fill="#fff">1,240</text><text x="340" y="115" font-size="10" fill="#94a3b8">Users</text>
+</g>
+<rect x="96" y="140" width="336" height="128" rx="10" fill="#12122a"/>
+<path d="M110 250 L160 226 L210 234 L260 196 L310 206 L360 172 L418 160 L418 258 L110 258Z" fill="url(#area)"/>
+<path d="M110 250 L160 226 L210 234 L260 196 L310 206 L360 172 L418 160" fill="none" stroke="#b794ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="418" cy="160" r="5" fill="#fff"/>
+<path d="M200 282h80l16 52H184z" fill="#1a1a35"/><rect x="150" y="334" width="180" height="12" rx="6" fill="#241f4a"/>
+</svg>

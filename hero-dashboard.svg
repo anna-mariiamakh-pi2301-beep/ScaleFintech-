@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" role="img">
+<defs>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9d5cff"/><stop offset=".55" stop-color="#5b21b6"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#12122a"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9d5cff" stop-opacity=".55"/><stop offset="1" stop-color="#9d5cff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".55"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="260" cy="210" rx="250" ry="190" fill="url(#glow)"/>
+<g transform="translate(20 150)">
+<rect width="300" height="200" rx="22" fill="url(#panel)" stroke="#4c3a8f"/>
+<text x="22" y="38" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#94a3b8">Portfolio Overview</text>
+<rect x="212" y="22" width="64" height="24" rx="12" fill="#22c55e" fill-opacity=".18"/><text x="226" y="39" font-family="Inter, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#22c55e">+12.4%</text>
+<text x="22" y="82" font-family="Inter, Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#fff">$48,290.00</text>
+<path d="M22 165 L60 148 L98 154 L136 128 L174 136 L212 108 L250 118 L278 100 L278 180 L22 180Z" fill="url(#area)"/>
+<path d="M22 165 L60 148 L98 154 L136 128 L174 136 L212 108 L250 118 L278 100" fill="none" stroke="#b794ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="278" cy="100" r="5" fill="#fff"/>
+</g>
+<g transform="translate(150 40) rotate(-6 150 100)">
+<rect width="330" height="200" rx="24" fill="url(#card)" stroke="#c4b5fd" stroke-opacity=".4"/>
+<circle cx="268" cy="52" r="30" fill="#fff" fill-opacity=".16"/><circle cx="296" cy="52" r="30" fill="#fff" fill-opacity=".26"/>
+<rect x="28" y="44" width="50" height="38" rx="8" fill="#fbbf24"/><path d="M28 63h50M53 44v38" stroke="#b45309" stroke-width="1.5"/>
+<text x="28" y="132" font-family="Inter, Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#fff" letter-spacing="3">4821  ••••  ••••  7305</text>
+<text x="28" y="172" font-family="Inter, Arial, Helvetica, sans-serif" font-size="12" fill="#ddd6fe">SCALEFINTECH</text><text x="250" y="172" font-family="Inter, Arial, Helvetica, sans-serif" font-size="12" fill="#ddd6fe">12/28</text>
+</g>
+<g transform="translate(330 290)">
+<rect width="170" height="86" rx="16" fill="#12122a" stroke="#4c3a8f"/>
+<circle cx="30" cy="43" r="16" fill="#22c55e" fill-opacity=".2"/><path d="M30 51V36M24 42l6-6 6 6" stroke="#22c55e" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="38" font-family="Inter, Arial, Helvetica, sans-serif" font-size="11" fill="#94a3b8">Income</text><text x="56" y="60" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#fff">+$3,240</text>
+</g>
+</svg>

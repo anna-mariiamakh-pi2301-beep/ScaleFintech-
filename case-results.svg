@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" width="560" height="430" role="img">
+<defs><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".5"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="280" cy="215" rx="270" ry="200" fill="url(#glow)"/>
+<g transform="translate(30 30) rotate(-7 110 190)"><rect width="220" height="380" rx="34" fill="#0d0d1a" stroke="#6d4bd8" stroke-width="2"/><rect x="82" y="12" width="56" height="8" rx="4" fill="#1f1f3d"/>
+<text x="24" y="62" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#fff">Wallet</text>
+<rect x="24" y="82" width="172" height="92" rx="16" fill="#5b21b6"/><text x="38" y="112" font-family="Inter, Arial, Helvetica, sans-serif" font-size="11" fill="#ddd6fe">Total balance</text><text x="38" y="146" font-family="Inter, Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#fff">$12,480</text>
+<g font-family="Inter, Arial, Helvetica, sans-serif" font-size="10" fill="#c4b5fd" text-anchor="middle"><rect x="24" y="196" width="50" height="54" rx="12" fill="#7c3aed" fill-opacity=".25"/><text x="49" y="228">Send</text><rect x="85" y="196" width="50" height="54" rx="12" fill="#7c3aed" fill-opacity=".25"/><text x="110" y="228">Receive</text><rect x="146" y="196" width="50" height="54" rx="12" fill="#7c3aed" fill-opacity=".25"/><text x="171" y="228">Top up</text></g>
+<path d="M24 330 L58 310 L92 318 L126 290 L160 300 L196 272" fill="none" stroke="#9d5cff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(280 10) rotate(5 110 190)"><rect width="220" height="380" rx="34" fill="#0d0d1a" stroke="#6d4bd8" stroke-width="2"/><rect x="82" y="12" width="56" height="8" rx="4" fill="#1f1f3d"/>
+<text x="24" y="62" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#fff">Transactions</text>
+<g font-family="Inter, Arial, Helvetica, sans-serif">
+<circle cx="40" cy="108" r="16" fill="#22c55e" fill-opacity=".2"/><text x="66" y="104" font-size="13" fill="#fff">Income</text><text x="66" y="120" font-size="10" fill="#94a3b8">Mar 15</text><text x="196" y="112" font-size="13" font-weight="700" fill="#22c55e" text-anchor="end">+$3,240</text>
+<circle cx="40" cy="164" r="16" fill="#ef4444" fill-opacity=".2"/><text x="66" y="160" font-size="13" fill="#fff">Payment</text><text x="66" y="176" font-size="10" fill="#94a3b8">Mar 14</text><text x="196" y="168" font-size="13" font-weight="700" fill="#ef4444" text-anchor="end">-$560</text>
+<circle cx="40" cy="220" r="16" fill="#7c3aed" fill-opacity=".35"/><text x="66" y="216" font-size="13" fill="#fff">Transfer</text><text x="66" y="232" font-size="10" fill="#94a3b8">Mar 13</text><text x="196" y="224" font-size="13" font-weight="700" fill="#fff" text-anchor="end">$1,800</text>
+<circle cx="40" cy="276" r="16" fill="#3b82f6" fill-opacity=".25"/><text x="66" y="272" font-size="13" fill="#fff">Invoice</text><text x="66" y="288" font-size="10" fill="#94a3b8">Mar 12</text><text x="196" y="280" font-size="13" font-weight="700" fill="#fff" text-anchor="end">$920</text>
+</g>
+<rect x="24" y="318" width="172" height="36" rx="18" fill="#7c3aed"/><text x="110" y="341" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">View all</text></g>
+</svg>
